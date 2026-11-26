@@ -348,3 +348,7 @@ else:
     for col, c in zip(cols, CHOICES):
         with col:
             st.button(f"{EMOJI[c]} {c.capitalize()}", key=f"play_{c}", on_click=play, args=(c,), use_container_width=True)
+
+
+
+            # GAME-STONE-PAPER-SCISSOR
